@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Web Dev Learning Hub Pro 🚀</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0b1220;
+        color: white;
+    }
+
+    header {
+        background: #111827;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        background: #1f2937;
+        padding: 10px;
+    }
+
+    nav button {
+        padding: 10px 14px;
+        border: none;
+        cursor: pointer;
+        background: #334155;
+        color: white;
+        border-radius: 6px;
+    }
+
+    nav button:hover {
+        background: #475569;
+    }
+
+    section {
+        display: none;
+        padding: 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .active {
+        display: block;
+    }
+
+    .card {
+        background: #111827;
+        padding: 18px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 300px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    textarea {
+        width: 100%;
+        height: 140px;
+        border-radius: 8px;
+        border: none;
+        padding: 10px;
+        margin-top: 10px;
+    }
+
+    button.run {
+        margin-top: 10px;
+        padding: 10px;
+        background: green;
+        border: none;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    iframe.output {
+        height: 180px;
+        background: white;
+    }
+
+    .quiz button {
+        display: block;
+        width: 100%;
+        margin: 6px 0;
+        padding: 10px;
+        background: #334155;
+        border: none;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .quiz button:hover {
+        background: #475569;
+    }
+
+    .tag {
+        display: inline-block;
+        padding: 5px 10px;
+        background: #2563eb;
+        border-radius: 6px;
+        margin-top: 10px;
+        font-size: 12px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>Web Development Learning Hub Pro 🚀</header>
+
+<nav>
+    <button onclick="showTab('home')">Home</button>
+    <button onclick="showTab('html')">HTML</button>
+    <button onclick="showTab('css')">CSS</button>
+    <button onclick="showTab('js')">JavaScript</button>
+    <button onclick="showTab('playground')">Playground</button>
+    <button onclick="showTab('quiz')">Quiz</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+    <div class="card">
+        <h2>Welcome to Web Dev Learning Hub 🚀</h2>
+        <p>Learn HTML, CSS, and JavaScript step-by-step with visuals, videos, and practice.</p>
+        <span class="tag">Beginner Friendly</span>
+
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" />
+
+        <h3>What you will learn:</h3>
+        <ul>
+            <li>How websites are built</li>
+            <li>How to design pages with CSS</li>
+            <li>How to make websites interactive with JavaScript</li>
+        </ul>
+    </div>
+</section>
+
+<!-- HTML -->
+<section id="html">
+    <div class="card">
+        <h2>HTML - Structure of Web Pages</h2>
+        <p>HTML (HyperText Markup Language) is used to build the structure of a website.</p>
+
+        <img src="https://images.unsplash.com/photo-1581276879432-15e50529f34b" />
+
+        <h3>Example:</h3>
+        <code>&lt;h1&gt;Hello World&lt;/h1&gt;</code>
+
+        <h3>Key HTML elements:</h3>
+        <ul>
+            <li>Headings (h1 - h6)</li>
+            <li>Paragraphs (p)</li>
+            <li>Images (img)</li>
+            <li>Links (a)</li>
+        </ul>
+
+        <h3>Video Lesson 🎥</h3>
+        <iframe src="https://www.youtube.com/embed/UB1O30fR-EE" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- CSS -->
+<section id="css">
+    <div class="card">
+        <h2>CSS - Styling Web Pages</h2>
+        <p>CSS makes websites beautiful by controlling colors, layout, and design.</p>
+
+        <img src="https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19" />
+
+        <h3>Example:</h3>
+        <code>h1 { color: blue; font-size: 30px; }</code>
+
+        <h3>What CSS controls:</h3>
+        <ul>
+            <li>Colors</li>
+            <li>Spacing (margin/padding)</li>
+            <li>Layouts (flexbox/grid)</li>
+            <li>Animations</li>
+        </ul>
+
+        <h3>Video Lesson 🎥</h3>
+        <iframe src="https://www.youtube.com/embed/yfoY53QXEnI" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- JS -->
+<section id="js">
+    <div class="card">
+        <h2>JavaScript - Make Websites Interactive</h2>
+        <p>JavaScript adds logic, actions, and interactivity to websites.</p>
+
+        <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd" />
+
+        <h3>Example:</h3>
+        <code>console.log("Hello World");</code>
+
+        <h3>What JS can do:</h3>
+        <ul>
+            <li>Buttons and clicks</li>
+            <li>Animations</li>
+            <li>Games</li>
+            <li>Dynamic content</li>
+        </ul>
+
+        <h3>Video Lesson 🎥</h3>
+        <iframe src="https://www.youtube.com/embed/W6NZfCO5SIk" allowfullscreen></iframe>
+    </div>
+</section>
+
+<!-- PLAYGROUND -->
+<section id="playground">
+    <div class="card">
+        <h2>Live Code Playground</h2>
+        <p>Write HTML and see results instantly:</p>
+
+        <textarea id="code"><h1>Hello Web Developer 🚀</h1></textarea>
+        <button class="run" onclick="runCode()">Run Code</button>
+
+        <iframe id="output" class="output"></iframe>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+    <div class="card quiz">
+        <h2>Quick Quiz 🧠</h2>
+
+        <p>What does CSS stand for?</p>
+
+        <button onclick="answer(false)">Computer Style Sheet</button>
+        <button onclick="answer(true)">Cascading Style Sheets</button>
+        <button onclick="answer(false)">Creative Style System</button>
+
+        <p id="result"></p>
+    </div>
+</section>
+
+<script>
+function showTab(tab) {
+    document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+    document.getElementById(tab).classList.add("active");
+}
+
+function runCode() {
+    let code = document.getElementById("code").value;
+    document.getElementById("output").contentDocument.body.innerHTML = code;
+}
+
+function answer(correct) {
+    document.getElementById("result").innerText =
+        correct ? "Correct! 🎉" : "Try again ❌";
+}
+</script>
+
+</body>
+</html>
